@@ -1,0 +1,50 @@
+export const events = [
+    {
+        title: "Next.js Conf 2026",
+        image: "/images/event1.png",
+        slug: "nextjs-conf-2026",
+        location: "San Francisco, CA",
+        date: "2026-10-25",
+        time: "10:00 AM",
+    },
+    {
+        title: "React Summit",
+        image: "/images/event2.png",
+        slug: "react-summit",
+        location: "Amsterdam, Netherlands",
+        date: "2026-06-14",
+        time: "09:00 AM",
+    },
+    {
+        title: "Tailwind Connect",
+        image: "/images/event3.png",
+        slug: "tailwind-connect",
+        location: "Online",
+        date: "2026-05-20",
+        time: "11:00 AM",
+    },
+    {
+        title: "JS World Conference",
+        image: "/images/event4.png",
+        slug: "js-world-conference",
+        location: "London, UK",
+        date: "2026-03-12",
+        time: "08:30 AM",
+    },
+    {
+        title: "GitHub Universe 2026",
+        image: "/images/event5.png",
+        slug: "github-universe-2026",
+        location: "San Francisco, CA",
+        date: "2026-11-08",
+        time: "10:00 AM",
+    },
+    {
+        title: "Node.js Interactive",
+        image: "/images/event6.png",
+        slug: "nodejs-interactive",
+        location: "Vancouver, Canada",
+        date: "2026-09-15",
+        time: "09:00 AM",
+    }
+];
